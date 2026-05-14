@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#006400</color> <!-- Dark Green -->
+    <color name="colorPrimaryDark">#004d00</color>
+    <color name="colorAccent">#FFD700</color> <!-- Golden Yellow -->
+    <color name="secondaryColor">#006400</color> <!-- Dark Green -->
+    
+    <color name="white">#FFFFFF</color>
+    <color name="black">#2D2926</color>
+    <color name="surfaceColor">#FFFDD0</color> <!-- Cream White -->
+    <color name="darkbrown">#546E7A</color> <!-- Blue Grey for better visibility -->
+    <color name="text_secondary">#455A64</color>
+    
+    <!-- Status colors for calendar - Updated per user request -->
+    <color name="calendar_nav_btn">#006400</color>
+    <color name="colorFree">#4CAF50</color> <!-- Green for Free -->
+    <color name="colorFreeText">#FFFFFF</color>
+    <color name="colorBooked">#FFEB3B</color> <!-- Yellow for Booked -->
+    <color name="colorBookedText">#000000</color>
+    <color name="colorPending">#F44336</color> <!-- Red for Pending -->
+    <color name="colorPendingText">#FFFFFF</color>
+    <color name="colorSelected">#FFD700</color> <!-- Golden for selected date -->
+
+    <!-- New theme colors -->
+    <color name="dark_green">#006400</color>
+    <color name="golden_yellow">#FFD700</color>
+    <color name="cream_white">#FFFDD0</color>
+    <color name="background_cream">#FFFDD0</color>
+</resources>

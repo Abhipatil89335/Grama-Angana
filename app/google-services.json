@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "255872334412",
+    "project_id": "gramaangana-c9335",
+    "storage_bucket": "gramaangana-c9335.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:255872334412:android:099cedc707e029bc1452e9",
+        "android_client_info": {
+          "package_name": "com.abhi.grama"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "255872334412-fi72id7msk5sgjmd66uruj5n5hm8e02s.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.abhi.grama",
+            "certificate_hash": "4f09708cf2fe3da1c74cf6dc3ac088b5df261546"
+          }
+        },
+        {
+          "client_id": "255872334412-0clorqve5uf3l78fm28e0mm1t4eo0df1.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD6S0onOLr0CVHBYl-6V_9ccXeJO9UW4ew"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "255872334412-0clorqve5uf3l78fm28e0mm1t4eo0df1.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
